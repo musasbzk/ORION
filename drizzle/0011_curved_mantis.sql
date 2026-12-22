@@ -1,0 +1,1 @@
+ALTER TYPE "public"."task_type" ADD VALUE 'video_upscale' BEFORE 'video_generate';
